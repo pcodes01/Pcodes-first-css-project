@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page title</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+        <img class="logo"src="logo.PNG" alt="student logo">
+    
+    
+    <div class="inner-box">
+        
+    <div class="login-box">        
+      <h2 class="stud">STUDENT LOGIN</h2>
+
+
+<hr class="hor">
+      
+  <form action="login.html" method="get">
+
+  <label class="left-label" for="idNumber">Identity Number:</label>
+  <input type="number" id="idNumber" name="idNumber" placeholder="Student/Applicant" required>
+
+  <label class="left-label" for="password">Password:</label>
+  <input
+    type="password"
+    id="password"
+    name="password"
+    placeholder="Password"
+    pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}"
+    title="Must contain uppercase, lowercase, a number, a symbol, and at least 8 characters"
+    required/>
+
+  <a href="#" class="right-link">Forgot Password?</a>
+
+  <button type="submit">Login</button>
+
+</form>
+</div>
+</body>
+</html>
